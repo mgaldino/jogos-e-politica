@@ -25,3 +25,7 @@ Grupo de estudos de teoria dos jogos aplicada à política. Os 12 encontros vão
 | 25/02/2027 | Concursos por recursos ou influência | [Tullock (1980), “Efficient Rent Seeking” (reedição)](https://doi.org/10.1007/978-1-4757-5055-3_2). | Sem seção dedicada identificada. |
 
 [Referências bibliográficas e origem dos arquivos](fontes.md)
+
+## Curso de Economia Política
+
+[Programa de Modelos Formais de Economia Política Doméstica e Internacional (FLS 6589, PDF)](curso/programa-fls6589-economia-politica-2027.pdf). Versão de 13 aulas para a oferta prevista no primeiro semestre de 2027.

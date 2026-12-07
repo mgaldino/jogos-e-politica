@@ -21,3 +21,7 @@ Leituras conferidas em 7 de dezembro de 2026. O arquivo [SHA256SUMS](SHA256SUMS)
 | Acemoglu, Daron, e James A. Robinson. 2001. “A Theory of Political Transitions.” *American Economic Review* 91(4), 938–963. | [PDF hospedado pelo MIT](https://economics.mit.edu/sites/default/files/publications/theory-of-political-transitions.pdf). [Periódico](https://doi.org/10.1257/aer.91.4.938). |
 | Grossman, Gene M., e Elhanan Helpman. 1994. “Protection for Sale.” *American Economic Review* 84(4), 833–850. | [PDF da publicação no material do curso de Ryan Safner](https://trades23.classes.ryansafner.com/files/readings/Grossman-Helpman-1994.pdf). [Periódico](https://www.jstor.org/stable/2118033). |
 | Tullock, Gordon. 1980. “Efficient Rent Seeking.” In *Toward a Theory of the Rent-Seeking Society*, organizado por James M. Buchanan, Robert D. Tollison e Gordon Tullock, pp. 97–112. Texas A&M University Press. | [Sumário da edição original](https://digitale-objekte.hbz-nrw.de/storage2/2018/07/07/file_6/8079700.pdf). [Reedição de 2001](https://doi.org/10.1007/978-1-4757-5055-3_2). |
+
+## Programa do curso
+
+[Programa da FLS 6589](curso/programa-fls6589-economia-politica-2027.pdf). Cópia do PDF gerado em 4 de dezembro de 2026 no projeto de Economia Política, na versão de 13 aulas preparada para a Comissão Coordenadora do Programa de pós-graduação.
